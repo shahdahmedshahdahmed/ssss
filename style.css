@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+html{
+    scroll-behavior: smooth;
+}
+.container{
+    width: 100px;
+}
+
+
+
+#herosection{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    background-image: url(hero\ img.jpg);
+    background-position: center;
+    box-sizing: cover;
+}
+#herosection .overlay{
+    position:absolute ;
+    inset: 0;
+    background-color: rgba(0,0,0,8);
+}
+
+#herosection.content{
+    position: relative;
+    z-index:z;
+    color: white;
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
